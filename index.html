@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NOVARA GROUP - Conseil stratégique & réalisation de projets</title>
+  <meta name="description" content="NOVARA GROUP accompagne dirigeants et organisations : conseil stratégique, solutions professionnelles, transformation digitale et accompagnement des entreprises. Paris · Genève · Dubaï.">
+  <meta name="theme-color" content="#111111">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://novara-group.example/">
+
+  <!-- Open Graph / réseaux sociaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="NOVARA GROUP">
+  <meta property="og:title" content="NOVARA GROUP — Nous transformons les ambitions en réalisations durables">
+  <meta property="og:description" content="Conseil stratégique, solutions professionnelles, transformation digitale et accompagnement des entreprises.">
+  <meta property="og:url" content="https://novara-group.example/">
+  <meta property="og:image" content="https://novara-group.example/assets/images/og-novara.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Polices : connexion anticipée + display=swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300..700&display=swap">
+
+  <!-- Image du Hero préchargée (LCP) -->
+  <link rel="preload" as="image" href="assets/images/hero-2400.webp" imagesrcset="assets/images/hero-1200.webp 1200w, assets/images/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Active les états d'animation uniquement si JS est disponible -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NOVARA GROUP",
+    "url": "https://novara-group.example/",
+    "logo": "https://novara-group.example/assets/images/favicon.svg",
+    "description": "Groupe de conseil et de réalisation de projets (entreprise fictive — projet de démonstration).",
+    "foundingDate": "2009",
+    "address": { "@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR" }
+  }
+  </script>
+</head>
+
+<body class="page-home">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ============================================================
+       INTRODUCTION CINÉMATIQUE
+       Une fenêtre s'ouvre sur l'horizon : quatre images défilent,
+       puis la dernière (le Hero) s'étend jusqu'à remplir l'écran.
+       ============================================================ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__frame">
+      <img class="loader__img" src="assets/images/proj-aurele-800.webp" srcset="assets/images/proj-aurele-800.webp 800w, assets/images/proj-aurele-1600.webp 1600w" sizes="100vw" alt="">
+      <img class="loader__img" src="assets/images/proj-helio-800.webp" srcset="assets/images/proj-helio-800.webp 800w, assets/images/proj-helio-1600.webp 1600w" sizes="100vw" alt="">
+      <img class="loader__img" src="assets/images/about-800.webp" srcset="assets/images/about-800.webp 800w, assets/images/about-1600.webp 1600w" sizes="100vw" alt="">
+      <img class="loader__img loader__img--hero" src="assets/images/hero-1200.webp" srcset="assets/images/hero-1200.webp 1200w, assets/images/hero-2400.webp 2400w" sizes="100vw" alt="">
+    </div>
+    <p class="loader__brand"><span>N</span><span>O</span><span>V</span><span>A</span><span>R</span><span>A</span></p>
+    <p class="loader__tag">Ambitions <span class="loader__star">✦</span> Réalisations</p>
+    <p class="loader__count"><span class="loader__num">000</span></p>
+  </div>
+
+  <!-- ============================================================
+       EN-TÊTE / NAVIGATION
+       ============================================================ -->
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="logo" href="#accueil" aria-label="NOVARA GROUP — retour à l'accueil">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.6 7.2 16.8 11.4 24 12 16.8 12.6 12.6 16.8 12 24 11.4 16.8 7.2 12.6 0 12 7.2 11.4 11.4 7.2 12 0Z"/></svg>
+        <span class="logo__word">NOVARA</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#accueil" data-nav="accueil"><span data-text="Accueil">Accueil</span></a></li>
+          <li><a class="nav__link" href="#a-propos" data-nav="a-propos"><span data-text="À propos">À propos</span></a></li>
+          <li><a class="nav__link" href="#expertise" data-nav="expertise"><span data-text="Expertise">Expertise</span></a></li>
+          <li><a class="nav__link" href="#realisations" data-nav="realisations"><span data-text="Réalisations">Réalisations</span></a></li>
+          <li><a class="nav__link" href="#contact" data-nav="contact"><span data-text="Contact">Contact</span></a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--pill header__cta" href="#contact" data-magnetic>
+        <span class="btn__label">Parlons de votre projet</span>
+        <span class="btn__icon" aria-hidden="true">→</span>
+      </a>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" data-menu-toggle>
+        <span class="visually-hidden" data-menu-label>Ouvrir le menu</span>
+        <span class="burger__line" aria-hidden="true"></span>
+        <span class="burger__line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu mobile plein écran -->
+  <div class="menu" id="menu-mobile" data-menu hidden>
+    <nav class="menu__nav" aria-label="Navigation mobile">
+      <ol class="menu__list">
+        <li><a class="menu__link" href="#accueil"><span class="menu__idx">01</span>Accueil</a></li>
+        <li><a class="menu__link" href="#a-propos"><span class="menu__idx">02</span>À propos</a></li>
+        <li><a class="menu__link" href="#expertise"><span class="menu__idx">03</span>Expertise</a></li>
+        <li><a class="menu__link" href="#realisations"><span class="menu__idx">04</span>Réalisations</a></li>
+        <li><a class="menu__link" href="#contact"><span class="menu__idx">05</span>Contact</a></li>
+      </ol>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--light btn--block" href="#contact"><span class="btn__label">Parlons de votre projet</span><span class="btn__icon" aria-hidden="true">→</span></a>
+      <p class="menu__meta">Paris · Genève · Dubaï<br><a href="mailto:contact@novara-group.example">contact@novara-group.example</a></p>
+    </div>
+  </div>
+
+  <!-- Indicateur de chapitre (bureau uniquement) -->
+  <p class="chapter" aria-hidden="true"><span class="chapter__num" data-chapter-num>00</span><span class="chapter__bar"><span class="chapter__fill" data-chapter-fill></span></span><span class="chapter__name" data-chapter-name>Accueil</span></p>
+
+  <main id="contenu">
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero" id="accueil" data-theme="dark" data-chapter="00" data-chapter-name="Accueil" aria-labelledby="hero-title">
+      <div class="hero__media" data-hero-media>
+        <img class="hero__img" src="assets/images/hero-2400.webp" srcset="assets/images/hero-1200.webp 1200w, assets/images/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1600" fetchpriority="high" decoding="async" alt="Tours de verre et d'acier vues en contre-plongée vers le ciel, au cœur d'un quartier d'affaires">
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+
+      <div class="hero__content container" data-hero-content>
+        <p class="hero__kicker eyebrow" data-hero-fade>
+          <span class="eyebrow__line" aria-hidden="true"></span>
+          Groupe de conseil &amp; de réalisation - depuis 2009
+        </p>
+
+        <h1 class="hero__title" id="hero-title" data-hero-title>
+          Nous transformons les ambitions en <em>réalisations</em> durables.
+        </h1>
+
+        <div class="hero__aside">
+          <p class="hero__lead" data-hero-fade>
+            NOVARA GROUP réunit stratèges, ingénieurs et designers pour accompagner les organisations qui préparent leur prochaine décennie — de la décision à la livraison.
+          </p>
+          <div class="hero__actions" data-hero-fade>
+            <a class="btn btn--light" href="#contact" data-magnetic>
+              <span class="btn__label">Parlons de votre projet</span>
+              <span class="btn__icon" aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn--ghost-light" href="#realisations">
+              <span class="btn__label">Voir nos réalisations</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__bottom container" data-hero-fade>
+        <a class="scroll-cue" href="#a-propos" aria-label="Défiler jusqu'à la section À propos">
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+          <span>Défiler</span>
+        </a>
+        <p class="hero__meta"><span>Paris</span><span>Genève</span><span>Dubaï</span></p>
+        <p class="hero__coords" aria-hidden="true">48°52′N — 2°19′E</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         À PROPOS
+         ============================================================ -->
+    <section class="about section" id="a-propos" data-theme="light" data-chapter="01" data-chapter-name="À propos" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-index" data-reveal="fade"><span>(01)</span> À propos</p>
+          <h2 class="section-title visually-hidden" id="about-title">Une maison de conseil qui va jusqu'à la réalisation</h2>
+        </header>
+
+        <p class="about__statement" data-reveal="fill">
+          Depuis 2009, NOVARA accompagne dirigeants et institutions dans les décisions qui façonnent leur avenir. Nous croyons qu'une ambition ne vaut que par la <em>qualité de son exécution</em>.
+        </p>
+
+        <div class="about__grid">
+          <figure class="about__figure about__figure--main" data-reveal="mask">
+            <div class="media" data-parallax="-8">
+              <img src="assets/images/about-1600.webp" srcset="assets/images/about-800.webp 800w, assets/images/about-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Grande salle de réunion baignée de lumière naturelle, avec une longue table et des baies vitrées">
+            </div>
+            <figcaption class="caption">Siège parisien — salle du conseil</figcaption>
+          </figure>
+
+          <figure class="about__figure about__figure--small" data-reveal="mask" data-depth="-60">
+            <div class="media">
+              <img src="assets/images/city-800.webp" width="800" height="532" loading="lazy" decoding="async" alt="Gratte-ciel lumineux se détachant sur un ciel clair">
+            </div>
+          </figure>
+
+          <div class="about__text">
+            <h3 class="about__subtitle" data-reveal="lines">Une structure pensée pour <em>tenir ses promesses</em>.</h3>
+            <p data-reveal="fade">Nos équipes pluridisciplinaires interviennent du diagnostic stratégique jusqu'à la mise en œuvre opérationnelle. Un seul interlocuteur, une seule exigence : des résultats mesurables, livrés dans les délais.</p>
+            <p data-reveal="fade">Indépendants, nous choisissons nos engagements avec soin pour leur consacrer l'attention de nos associés, du premier rendez-vous à la dernière livraison.</p>
+
+            <dl class="facts" data-reveal="stagger">
+              <div class="facts__item"><dt>Fondation</dt><dd>2009</dd></div>
+              <div class="facts__item"><dt>Bureaux</dt><dd>3</dd></div>
+              <div class="facts__item"><dt>Experts</dt><dd>140</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERTISE — index interactif
+         ============================================================ -->
+    <section class="expertise section" id="expertise" data-theme="light" data-chapter="02" data-chapter-name="Expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <p class="section-index" data-reveal="fade"><span>(02)</span> Expertise</p>
+          <h2 class="section-title" id="expertise-title" data-reveal="lines">Quatre savoir-faire, <em>une seule</em> exigence.</h2>
+          <p class="section-intro" data-reveal="fade">Nos domaines d'intervention se complètent pour couvrir l'ensemble du cycle de vos projets. Survolez ou sélectionnez une expertise pour en découvrir le détail.</p>
+        </header>
+
+        <ol class="exp-list" data-exp-list>
+          <li class="exp" data-exp="0">
+            <h3 class="exp__heading">
+              <button class="exp__trigger" type="button" aria-expanded="false" aria-controls="exp-panel-1" id="exp-btn-1">
+                <span class="exp__num">01</span>
+                <span class="exp__title">Conseil stratégique</span>
+                <span class="exp__tags" aria-hidden="true">Croissance · Gouvernance · M&amp;A</span>
+                <span class="exp__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="exp__panel" id="exp-panel-1" role="region" aria-labelledby="exp-btn-1" hidden>
+              <div class="exp__panel-inner">
+                <img class="exp__thumb" src="assets/images/exp-conseil-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Échange entre consultants autour d'un ordinateur portable">
+                <p class="exp__desc">Clarifier la direction, arbitrer avec lucidité. Nous aidons les comités de direction à formuler une stratégie lisible, à la traduire en feuille de route et à sécuriser les décisions qui engagent l'entreprise.</p>
+                <ul class="exp__services">
+                  <li>Stratégie de croissance</li>
+                  <li>Gouvernance &amp; organisation</li>
+                  <li>Due diligence &amp; fusions-acquisitions</li>
+                  <li>Plans de transformation</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="exp" data-exp="1">
+            <h3 class="exp__heading">
+              <button class="exp__trigger" type="button" aria-expanded="false" aria-controls="exp-panel-2" id="exp-btn-2">
+                <span class="exp__num">02</span>
+                <span class="exp__title">Solutions professionnelles</span>
+                <span class="exp__tags" aria-hidden="true">Programmes · Opérations · Immobilier</span>
+                <span class="exp__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="exp__panel" id="exp-panel-2" role="region" aria-labelledby="exp-btn-2" hidden>
+              <div class="exp__panel-inner">
+                <img class="exp__thumb" src="assets/images/exp-solutions-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Ingénieur annotant des plans techniques sur une table de travail">
+                <p class="exp__desc">Des dispositifs sur mesure, conçus pour durer. Nous pilotons des programmes complexes — industriels, immobiliers ou organisationnels — avec une méthode éprouvée et une transparence totale sur l'avancement.</p>
+                <ul class="exp__services">
+                  <li>Pilotage de programmes</li>
+                  <li>Excellence opérationnelle</li>
+                  <li>Achats &amp; chaîne d'approvisionnement</li>
+                  <li>Maîtrise d'ouvrage immobilière</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="exp" data-exp="2">
+            <h3 class="exp__heading">
+              <button class="exp__trigger" type="button" aria-expanded="false" aria-controls="exp-panel-3" id="exp-btn-3">
+                <span class="exp__num">03</span>
+                <span class="exp__title">Transformation digitale</span>
+                <span class="exp__tags" aria-hidden="true">Data · IA · Plateformes</span>
+                <span class="exp__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="exp__panel" id="exp-panel-3" role="region" aria-labelledby="exp-btn-3" hidden>
+              <div class="exp__panel-inner">
+                <img class="exp__thumb" src="assets/images/exp-digital-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Développeurs travaillant sur plusieurs écrans dans un espace lumineux">
+                <p class="exp__desc">La technologie au service de la stratégie, jamais l'inverse. Nous concevons des feuilles de route data et IA réalistes, modernisons les systèmes et livrons des produits numériques adoptés par leurs utilisateurs.</p>
+                <ul class="exp__services">
+                  <li>Feuilles de route data &amp; IA</li>
+                  <li>Architecture des systèmes</li>
+                  <li>Produits &amp; plateformes numériques</li>
+                  <li>Cybersécurité &amp; conformité</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="exp" data-exp="3">
+            <h3 class="exp__heading">
+              <button class="exp__trigger" type="button" aria-expanded="false" aria-controls="exp-panel-4" id="exp-btn-4">
+                <span class="exp__num">04</span>
+                <span class="exp__title">Accompagnement des entreprises</span>
+                <span class="exp__tags" aria-hidden="true">Dirigeants · Talents · International</span>
+                <span class="exp__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="exp__panel" id="exp-panel-4" role="region" aria-labelledby="exp-btn-4" hidden>
+              <div class="exp__panel-inner">
+                <img class="exp__thumb" src="assets/images/exp-accompagnement-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Équipe réunie autour d'une table, ordinateurs ouverts, en pleine séance de travail">
+                <p class="exp__desc">Le changement réussit quand les équipes le portent. Nous accompagnons dirigeants et collaborateurs dans les moments clés : nouvelle organisation, croissance rapide, implantation à l'international.</p>
+                <ul class="exp__services">
+                  <li>Coaching de dirigeants</li>
+                  <li>Conduite du changement</li>
+                  <li>Développement des talents</li>
+                  <li>Implantation internationale</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Aperçu flottant qui suit le curseur (souris uniquement) -->
+      <div class="exp-preview" aria-hidden="true" data-exp-preview>
+        <div class="exp-preview__inner">
+          <img src="assets/images/exp-conseil-800.webp" alt="" loading="lazy" width="800" height="533">
+          <img src="assets/images/exp-solutions-800.webp" alt="" loading="lazy" width="800" height="450">
+          <img src="assets/images/exp-digital-800.webp" alt="" loading="lazy" width="800" height="533">
+          <img src="assets/images/exp-accompagnement-800.webp" alt="" loading="lazy" width="800" height="533">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RÉALISATIONS — défilement horizontal épinglé (bureau)
+         ============================================================ -->
+    <section class="work" id="realisations" data-theme="dark" data-chapter="03" data-chapter-name="Réalisations" aria-labelledby="work-title">
+      <div class="work__pin" data-work-pin>
+        <div class="work__track" data-work-track>
+
+          <header class="work__intro">
+            <p class="section-index section-index--light" data-reveal="fade"><span>(03)</span> Réalisations</p>
+            <h2 class="section-title section-title--light" id="work-title" data-reveal="lines">Des projets qui <em>changent</em> d'échelle.</h2>
+            <p class="work__lead" data-reveal="fade">Une sélection d'engagements récents, menés de la stratégie jusqu'à la livraison.</p>
+            <p class="work__hint" aria-hidden="true"><span class="work__hint-line"></span>Faites défiler</p>
+          </header>
+
+          <article class="project project--portrait">
+            <a class="project__link" href="pages/projets/maison-aurele.html" data-cursor="Voir">
+              <figure class="project__figure">
+                <div class="project__media">
+                  <img src="assets/images/proj-aurele-800.webp" srcset="assets/images/proj-aurele-800.webp 800w, assets/images/proj-aurele-1600.webp 1600w" sizes="(min-width: 1024px) 32vw, 100vw" width="1600" height="2265" loading="lazy" decoding="async" alt="Façade blanche d'un immeuble contemporain aux volumes en porte-à-faux">
+                </div>
+              </figure>
+              <div class="project__info">
+                <p class="project__meta"><span>01</span><span>Immobilier de prestige</span><span>Paris — 2024</span></p>
+                <h3 class="project__title">Maison Aurèle</h3>
+                <p class="project__desc">Repositionnement stratégique et pilotage de la réhabilitation d'un siège historique de 18&nbsp;000&nbsp;m², livré sans dépassement de calendrier.</p>
+                <span class="project__cta">Découvrir le projet <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project project--landscape">
+            <a class="project__link" href="pages/projets/helio-capital.html" data-cursor="Voir">
+              <figure class="project__figure">
+                <div class="project__media">
+                  <img src="assets/images/proj-helio-2-800.webp" srcset="assets/images/proj-helio-2-800.webp 800w, assets/images/proj-helio-2-1600.webp 1600w" sizes="(min-width: 1024px) 50vw, 100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Tours de verre sombres sous un ciel couvert, perspective montante">
+                </div>
+              </figure>
+              <div class="project__info">
+                <p class="project__meta"><span>02</span><span>Services financiers</span><span>Genève — 2023</span></p>
+                <h3 class="project__title">Helio Capital</h3>
+                <p class="project__desc">Transformation digitale d'une banque privée : nouvelle plateforme client, migration cloud et refonte des parcours de conseil.</p>
+                <span class="project__cta">Découvrir le projet <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project project--landscape project--low">
+            <a class="project__link" href="pages/projets/campus-vertex.html" data-cursor="Voir">
+              <figure class="project__figure">
+                <div class="project__media">
+                  <img src="assets/images/proj-vertex-800.webp" srcset="assets/images/proj-vertex-800.webp 800w, assets/images/proj-vertex-1600.webp 1600w" sizes="(min-width: 1024px) 44vw, 100vw" width="1600" height="1068" loading="lazy" decoding="async" alt="Plateau de bureaux contemporain avec verrières, béton brut et grande table commune">
+                </div>
+              </figure>
+              <div class="project__info">
+                <p class="project__meta"><span>03</span><span>Technologie</span><span>Lyon — 2024</span></p>
+                <h3 class="project__title">Campus Vertex</h3>
+                <p class="project__desc">Conception d'un campus de 1&nbsp;200 collaborateurs et conduite du changement vers des modes de travail hybrides.</p>
+                <span class="project__cta">Découvrir le projet <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project project--portrait">
+            <a class="project__link" href="pages/projets/port-lumen.html" data-cursor="Voir">
+              <figure class="project__figure">
+                <div class="project__media">
+                  <img src="assets/images/proj-lumen-800.webp" srcset="assets/images/proj-lumen-800.webp 800w, assets/images/proj-lumen-1600.webp 1600w" sizes="(min-width: 1024px) 34vw, 100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Vue aérienne d'un vaste chantier avec une équipe d'ingénieurs en gilets de sécurité">
+                </div>
+              </figure>
+              <div class="project__info">
+                <p class="project__meta"><span>04</span><span>Infrastructure &amp; logistique</span><span>Dubaï — 2022</span></p>
+                <h3 class="project__title">Port Lumen</h3>
+                <p class="project__desc">Structuration et accompagnement d'un hub logistique multimodal, de l'étude de faisabilité à la mise en service.</p>
+                <span class="project__cta">Découvrir le projet <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </article>
+
+          <aside class="work__outro" aria-label="Appel à projet">
+            <p class="work__outro-kicker">Prochain chapitre</p>
+            <p class="work__outro-title">Votre projet <em>pourrait</em> être le suivant.</p>
+            <a class="btn btn--light" href="#contact" data-magnetic><span class="btn__label">Démarrer la conversation</span><span class="btn__icon" aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+
+        <div class="work__progress" aria-hidden="true">
+          <span class="work__progress-bar"><span class="work__progress-fill" data-work-fill></span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CHIFFRES CLÉS
+         ============================================================ -->
+    <section class="figures section" id="chiffres" data-theme="light" data-chapter="04" data-chapter-name="Chiffres clés" aria-labelledby="figures-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <p class="section-index" data-reveal="fade"><span>(04)</span> Chiffres clés</p>
+          <h2 class="section-title" id="figures-title" data-reveal="lines">La preuve <em>par l'exécution</em>.</h2>
+        </header>
+
+        <ul class="figures__list" data-reveal="stagger">
+          <li class="figure">
+            <p class="figure__value"><span data-count="17">17</span></p>
+            <p class="figure__label">Années d'expérience</p>
+            <p class="figure__note">Fondé à Paris en 2009, le groupe opère aujourd'hui sur trois continents.</p>
+          </li>
+          <li class="figure">
+            <p class="figure__value"><span data-count="320">320</span><sup>+</sup></p>
+            <p class="figure__label">Projets réalisés</p>
+            <p class="figure__note">Des missions de conseil aux programmes pluriannuels de plusieurs centaines de millions d'euros.</p>
+          </li>
+          <li class="figure">
+            <p class="figure__value"><span data-count="180">180</span></p>
+            <p class="figure__label">Clients accompagnés</p>
+            <p class="figure__note">Grands groupes, ETI et institutions — 72&nbsp;% nous confient une deuxième mission.</p>
+          </li>
+          <li class="figure">
+            <p class="figure__value"><span data-count="4">4</span></p>
+            <p class="figure__label">Domaines d'expertise</p>
+            <p class="figure__note">Une offre intégrée, de la stratégie à la transformation des équipes.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TÉMOIGNAGES
+         ============================================================ -->
+    <section class="voices section" id="temoignages" data-theme="light" data-chapter="05" data-chapter-name="Témoignages" aria-labelledby="voices-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-index" data-reveal="fade"><span>(05)</span> Témoignages</p>
+          <h2 class="visually-hidden" id="voices-title">Ce que disent nos clients</h2>
+        </header>
+
+        <div class="voices__stage" data-slider aria-roledescription="carrousel" aria-label="Témoignages clients">
+          <span class="voices__mark" aria-hidden="true">“</span>
+
+          <div class="voices__slides" aria-live="polite">
+            <figure class="voice is-active" data-slide aria-roledescription="diapositive" aria-label="1 sur 3">
+              <blockquote class="voice__quote">
+                <p>NOVARA a transformé une intuition stratégique en un programme d'exécution d'une rigueur rare. Leur équipe s'est comportée comme une extension de notre direction générale.</p>
+              </blockquote>
+              <figcaption class="voice__author">
+                <span class="voice__name">Claire Vasseur</span>
+                <span class="voice__role">Directrice générale — Maison Aurèle</span>
+              </figcaption>
+            </figure>
+            <figure class="voice" data-slide aria-roledescription="diapositive" aria-label="2 sur 3" hidden>
+              <blockquote class="voice__quote">
+                <p>La qualité d'un conseil se mesure dans la durée. Trois ans après notre migration, la plateforme est devenue notre premier levier de croissance.</p>
+              </blockquote>
+              <figcaption class="voice__author">
+                <span class="voice__name">Thomas Reinhardt</span>
+                <span class="voice__role">Directeur des opérations — Helio Capital</span>
+              </figcaption>
+            </figure>
+            <figure class="voice" data-slide aria-roledescription="diapositive" aria-label="3 sur 3" hidden>
+              <blockquote class="voice__quote">
+                <p>Ils écoutent avant de recommander, et ils restent quand il faut livrer. C'est exactement ce que l'on attend d'un partenaire.</p>
+              </blockquote>
+              <figcaption class="voice__author">
+                <span class="voice__name">Samira El Idrissi</span>
+                <span class="voice__role">Présidente — Lumen Logistics</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="voices__controls">
+            <p class="voices__count" aria-hidden="true"><span data-slide-current>01</span> / <span>03</span></p>
+            <span class="voices__progress" aria-hidden="true"><span class="voices__progress-fill" data-slide-fill></span></span>
+            <div class="voices__buttons">
+              <button class="round-btn" type="button" data-slide-prev aria-label="Témoignage précédent">←</button>
+              <button class="round-btn" type="button" data-slide-next aria-label="Témoignage suivant">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bandeau de références (clients fictifs) -->
+      <div class="marquee" aria-label="Ils nous font confiance (références fictives)">
+        <div class="marquee__track">
+          <ul class="marquee__list">
+            <li>Maison Aurèle</li><li>Helio Capital</li><li>Vertex</li><li>Lumen Logistics</li><li>Atelier Orsay</li><li>Banque Sérac</li><li>Groupe Halden</li><li>Meridia</li>
+          </ul>
+          <ul class="marquee__list" aria-hidden="true">
+            <li>Maison Aurèle</li><li>Helio Capital</li><li>Vertex</li><li>Lumen Logistics</li><li>Atelier Orsay</li><li>Banque Sérac</li><li>Groupe Halden</li><li>Meridia</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section class="contact" id="contact" data-theme="dark" data-chapter="06" data-chapter-name="Contact" aria-labelledby="contact-title">
+      <div class="contact__band" data-reveal="mask">
+        <div class="media" data-parallax="-12">
+          <img src="assets/images/contact-1600.webp" srcset="assets/images/contact-800.webp 800w, assets/images/contact-1600.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="">
+        </div>
+      </div>
+
+      <div class="container contact__inner">
+        <h2 class="contact__title" id="contact-title" data-reveal="lines">Parlons de <em>votre</em> projet.</h2>
+
+        <div class="contact__grid">
+          <div class="contact__intro">
+            <p class="section-index section-index--light"><span>(06)</span> Contact</p>
+            <p class="contact__lead" data-reveal="fade">Un projet, une question, une ambition à structurer ? Décrivez-nous votre contexte : un associé vous répond personnellement sous 48&nbsp;heures ouvrées.</p>
+
+            <dl class="contact__details" data-reveal="stagger">
+              <div><dt>Écrire</dt><dd><a class="link-line" href="mailto:contact@novara-group.example">contact@novara-group.example</a></dd></div>
+              <div><dt>Appeler</dt><dd><a class="link-line" href="tel:+33100000000">+33 1 00 00 00 00</a></dd></div>
+              <div><dt>Nous rencontrer</dt><dd>12 avenue de l'Horizon<br>75008 Paris</dd></div>
+            </dl>
+            <p class="contact__fiction">Coordonnées fictives — NOVARA GROUP est une entreprise imaginaire.</p>
+          </div>
+
+          <form class="form" data-form novalidate aria-describedby="form-note" data-endpoint="">
+            <div class="form__status" data-form-status role="status" aria-live="polite" tabindex="-1"></div>
+
+            <div class="form__row">
+              <div class="field">
+                <input class="field__input" id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" placeholder=" " aria-describedby="f-name-err">
+                <label class="field__label" for="f-name">Nom complet <span aria-hidden="true">*</span></label>
+                <p class="field__error" id="f-name-err"></p>
+              </div>
+              <div class="field">
+                <input class="field__input" id="f-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder=" " aria-describedby="f-email-err">
+                <label class="field__label" for="f-email">Adresse e-mail <span aria-hidden="true">*</span></label>
+                <p class="field__error" id="f-email-err"></p>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <input class="field__input" id="f-company" name="company" type="text" autocomplete="organization" maxlength="100" placeholder=" " aria-describedby="f-company-err">
+                <label class="field__label" for="f-company">Entreprise</label>
+                <p class="field__error" id="f-company-err"></p>
+              </div>
+              <div class="field field--select">
+                <select class="field__input" id="f-subject" name="subject" required aria-describedby="f-subject-err">
+                  <option value="" selected disabled hidden></option>
+                  <option>Conseil stratégique</option>
+                  <option>Solutions professionnelles</option>
+                  <option>Transformation digitale</option>
+                  <option>Accompagnement des entreprises</option>
+                  <option>Autre demande</option>
+                </select>
+                <label class="field__label" for="f-subject">Sujet <span aria-hidden="true">*</span></label>
+                <p class="field__error" id="f-subject-err"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <textarea class="field__input field__input--area" id="f-message" name="message" rows="4" required minlength="20" maxlength="2000" placeholder=" " aria-describedby="f-message-err f-message-count"></textarea>
+              <label class="field__label" for="f-message">Votre message <span aria-hidden="true">*</span></label>
+              <p class="field__count" id="f-message-count" data-count-chars>0 / 2000</p>
+              <p class="field__error" id="f-message-err"></p>
+            </div>
+
+            <!-- Champ piège anti-spam : invisible pour les humains -->
+            <div class="field--trap" aria-hidden="true">
+              <label for="f-website">Ne pas remplir</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="check">
+              <input class="check__input" id="f-consent" name="consent" type="checkbox" required aria-describedby="f-consent-err">
+              <label class="check__label" for="f-consent">J'accepte que mes données soient utilisées pour répondre à ma demande, conformément à la <a href="pages/confidentialite.html">politique de confidentialité</a>. <span aria-hidden="true">*</span></label>
+              <p class="field__error" id="f-consent-err"></p>
+            </div>
+
+            <div class="form__foot">
+              <button class="btn btn--light btn--submit" type="submit" data-magnetic>
+                <span class="btn__label" data-submit-label>Envoyer le message</span>
+                <span class="btn__icon" aria-hidden="true">→</span>
+              </button>
+              <p class="form__note" id="form-note" data-form-note>Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       PIED DE PAGE
+       ============================================================ -->
+  <footer class="footer" data-theme="dark">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__about">
+          <a class="logo logo--light" href="#accueil" aria-label="NOVARA GROUP — retour en haut de page">
+            <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.6 7.2 16.8 11.4 24 12 16.8 12.6 12.6 16.8 12 24 11.4 16.8 7.2 12.6 0 12 7.2 11.4 11.4 7.2 12 0Z"/></svg>
+            <span class="logo__word">NOVARA</span>
+          </a>
+          <p>Groupe indépendant de conseil et de réalisation. Nous accompagnons les organisations ambitieuses, de la stratégie jusqu'à la livraison.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Navigation du pied de page">
+          <h2 class="footer__heading">Navigation</h2>
+          <ul>
+            <li><a class="link-line" href="#accueil">Accueil</a></li>
+            <li><a class="link-line" href="#a-propos">À propos</a></li>
+            <li><a class="link-line" href="#expertise">Expertise</a></li>
+            <li><a class="link-line" href="#realisations">Réalisations</a></li>
+            <li><a class="link-line" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__heading">Coordonnées <span class="footer__tag">fictives</span></h2>
+          <address>
+            12 avenue de l'Horizon, 75008 Paris<br>
+            <a class="link-line" href="mailto:contact@novara-group.example">contact@novara-group.example</a><br>
+            <a class="link-line" href="tel:+33100000000">+33 1 00 00 00 00</a>
+          </address>
+          <p class="footer__clock">Paris — <time data-clock>--:--</time></p>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__heading">Suivre</h2>
+          <ul>
+            <li><a class="link-line" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (nouvel onglet)</span></a></li>
+            <li><a class="link-line" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram<span class="visually-hidden"> (nouvel onglet)</span></a></li>
+            <li><a class="link-line" href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Behance<span class="visually-hidden"> (nouvel onglet)</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer__word" aria-hidden="true" data-footer-word>NOVARA</p>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> NOVARA GROUP — Entreprise fictive, projet de démonstration.</p>
+        <ul class="footer__legal">
+          <li><a class="link-line" href="pages/mentions-legales.html">Mentions légales</a></li>
+          <li><a class="link-line" href="pages/confidentialite.html">Confidentialité</a></li>
+        </ul>
+        <a class="back-top" href="#accueil" data-magnetic>Haut de page <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Curseur contextuel (souris uniquement) -->
+  <div class="cursor" aria-hidden="true" data-cursor-el><span class="cursor__label" data-cursor-label>Voir</span></div>
+
+  <!-- Scripts : différés, bibliothèques locales -->
+  <script src="assets/js/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/vendor/SplitText.min.js" defer></script>
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/form.js" defer></script>
+  <script src="assets/js/interactions.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+</body>
+</html>
