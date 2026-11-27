@@ -3,6 +3,8 @@
 Site vitrine haut de gamme pour **NOVARA GROUP**, groupe de conseil et de réalisation *fictif*.
 Projet de démonstration / portfolio : HTML5 sémantique, CSS moderne, JavaScript vanilla, GSAP.
 
+**Démo en ligne : https://emmanuel24-dot.github.io/novara-group/**
+
 > Toutes les informations (entreprise, clients, chiffres, témoignages, coordonnées) sont imaginaires.
 
 ---
@@ -73,7 +75,7 @@ npx serve .
 
 Ouvrez ensuite `http://localhost:8000`. Ouvrir `index.html` directement fonctionne aussi. Seule la page 404, qui utilise des chemins absolus, a besoin d'un serveur.
 
-**Déploiement** : GitHub Pages (*Settings → Pages → Deploy from branch*), Netlify ou Vercel, sans configuration. Avant la mise en ligne, remplacez le domaine `novara-group.example` dans les balises `canonical` et Open Graph, dans `robots.txt` et dans `sitemap.xml`.
+**Déploiement** : le site est publié sur GitHub Pages depuis la branche `main` (racine). Le fichier `.nojekyll` désactive le traitement Jekyll. Pour un autre hébergement ou un domaine personnalisé, mettez à jour l'URL dans les balises `canonical` et Open Graph, dans `robots.txt` et `sitemap.xml`, ainsi que les chemins absolus `/novara-group/` de `404.html`.
 
 ## Formulaire de contact
 

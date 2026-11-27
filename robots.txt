@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://novara-group.example/sitemap.xml
+Sitemap: https://emmanuel24-dot.github.io/novara-group/sitemap.xml
