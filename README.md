@@ -54,10 +54,9 @@ novara-group/
     │   ├── interactions.js     Accordéon Expertise, aperçu flottant, boutons magnétiques, curseur
     │   ├── animations.js       Intro, Hero, révélations, parallaxes, galerie épinglée, compteurs
     │   └── vendor/             GSAP 3.13 (+ ScrollTrigger, SplitText), Lenis 1.3 — hébergés localement
-    └── images/                 WebP en 800/1600 px (2400 px pour le Hero), og-novara.jpg, favicon.svg
+    ├── fonts/                  Instrument Serif, Manrope (woff2, sous-ensemble latin) + licences OFL
+    └── images/                 WebP en 600 à 1600 px (jusqu'à 2400 px pour le Hero), og-novara.jpg, favicon.svg
 ```
-
-Les polices viennent de Google Fonts. Le dossier `fonts/` prévu au départ n'existe donc pas (voir *Auto-héberger les polices* plus bas).
 
 ## Installation & utilisation
 
@@ -99,7 +98,7 @@ Le formulaire valide tous les champs : champs requis, format de l'e-mail, longue
 ## Performance & SEO
 
 - Images WebP étalonnées en deux tailles, `srcset`/`sizes`, `width`/`height` pour éviter les décalages de mise en page, `loading="lazy"` hors du premier écran, préchargement de l'image du Hero en `fetchpriority="high"`.
-- Scripts en `defer`, bibliothèques hébergées localement (≈ 140 Ko non compressés), polices avec `preconnect` et `display=swap`.
+- Scripts en `defer`, bibliothèques hébergées localement (≈ 140 Ko non compressés), polices auto-hébergées (≈ 66 Ko), préchargées et en `font-display: swap` : aucune requête vers un serveur tiers (RGPD).
 - Animations limitées à `transform`, `opacity` et `clip-path`. Les boucles `requestAnimationFrame` ne tournent que pendant les interactions.
 - Meta description, Open Graph, Twitter Card, données structurées `Organization`, `sitemap.xml`, `robots.txt`.
 
@@ -113,10 +112,10 @@ Le formulaire valide tous les champs : champs requis, format de l'e-mail, longue
 
 - **Couleurs, typographies, espacements** : variables CSS en tête de `assets/css/style.css`.
 - **Projets** : un bloc `<article class="project">` par projet dans `index.html`, et une page dans `pages/projets/`.
-- **Auto-héberger les polices** (RGPD) : téléchargez les fichiers `woff2`, placez-les dans `assets/fonts/`, déclarez-les avec `@font-face` et retirez les liens Google Fonts.
+- **Polices** : fichiers `woff2` dans `assets/fonts/`, déclarés par `@font-face` en tête de `style.css` et préchargés dans le `<head>` de chaque page.
 
 ## Crédits
 
 - Photographies : [Unsplash](https://unsplash.com/), sous [licence Unsplash](https://unsplash.com/license), recadrées et étalonnées.
 - [GSAP](https://gsap.com/) (licence standard « no charge ») · [Lenis](https://github.com/darkroomengineering/lenis) (MIT).
-- Polices : Instrument Serif et Manrope (SIL Open Font License).
+- Polices : Instrument Serif et Manrope (SIL Open Font License, textes dans `assets/fonts/`).
