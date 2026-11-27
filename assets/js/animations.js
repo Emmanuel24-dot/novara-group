@@ -141,9 +141,16 @@
     const counter = { v: 0 };
     const render = () => { num.textContent = String(Math.round(counter.v)).padStart(3, '0'); };
 
+    // Mobile : intro resserrée (première image puis Hero) et jouée plus vite
+    const seq = mobile ? [imgs[0], heroImg] : imgs;
+    if (mobile) {
+      imgs.filter((img) => !seq.includes(img)).forEach((img) => img.remove());
+      tl.timeScale(1.4);
+    }
+
     gsap.set(letters, { yPercent: 110 });
     gsap.set(tag, { autoAlpha: 0, y: 10 });
-    gsap.set(imgs, { scale: 1.18 });
+    gsap.set(seq, { scale: 1.18 });
 
     tl.to(tag, { autoAlpha: 1, y: 0, duration: 0.9, ease: 'power3.out' }, 0)
       .to(letters, { yPercent: 0, duration: 1.1, stagger: 0.06, ease: EXPO }, 0.1)
@@ -151,7 +158,7 @@
       .to(counter, { v: 72, duration: 1.7, ease: 'power2.inOut', onUpdate: render }, 0.1);
 
     // Défilé d'images dans la fenêtre : chaque image monte, la suivante la recouvre
-    imgs.forEach((img, i) => {
+    seq.forEach((img, i) => {
       if (i === 0) {
         tl.to(img, { scale: 1.04, duration: 1.6, ease: 'power2.out' }, 0.15);
         return;
@@ -159,7 +166,7 @@
       const at = 0.55 + i * 0.38;
       tl.fromTo(img, { opacity: 1, clipPath: 'inset(100% 0% 0% 0%)' },
         { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.6, ease: 'expo.inOut' }, at)
-        .to(img, { scale: i === imgs.length - 1 ? 1.14 : 1.04, duration: 1.2, ease: 'power2.out' }, at);
+        .to(img, { scale: i === seq.length - 1 ? 1.14 : 1.04, duration: 1.2, ease: 'power2.out' }, at);
     });
 
     // On attend que l'image du Hero soit réellement prête
@@ -332,6 +339,7 @@
     SplitText.create(el, {
       type: 'words',
       wordsClass: 'word',
+      aria: 'none', // le texte accessible est porté par une copie masquée
       autoSplit: true,
       onSplit(self) {
         const tl = gsap.timeline({

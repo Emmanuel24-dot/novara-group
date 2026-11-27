@@ -26,10 +26,12 @@
   <!-- Polices : connexion anticipée + display=swap -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300..700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300..700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300..700&display=swap"></noscript>
 
   <!-- Image du Hero préchargée (LCP) -->
-  <link rel="preload" as="image" href="assets/images/hero-2400.webp" imagesrcset="assets/images/hero-1200.webp 1200w, assets/images/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/hero-1800.webp" imagesrcset="assets/images/hero-1200.webp 1200w, assets/images/hero-1800.webp 1800w, assets/images/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
 
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/responsive.css">
@@ -61,10 +63,10 @@
        ============================================================ -->
   <div class="loader" aria-hidden="true">
     <div class="loader__frame">
-      <img class="loader__img" src="assets/images/proj-aurele-800.webp" srcset="assets/images/proj-aurele-800.webp 800w, assets/images/proj-aurele-1600.webp 1600w" sizes="100vw" alt="">
+      <img class="loader__img" fetchpriority="high" src="assets/images/proj-aurele-800.webp" srcset="assets/images/proj-aurele-800.webp 800w, assets/images/proj-aurele-1600.webp 1600w" sizes="100vw" alt="">
       <img class="loader__img" src="assets/images/proj-helio-800.webp" srcset="assets/images/proj-helio-800.webp 800w, assets/images/proj-helio-1600.webp 1600w" sizes="100vw" alt="">
       <img class="loader__img" src="assets/images/about-800.webp" srcset="assets/images/about-800.webp 800w, assets/images/about-1600.webp 1600w" sizes="100vw" alt="">
-      <img class="loader__img loader__img--hero" src="assets/images/hero-1200.webp" srcset="assets/images/hero-1200.webp 1200w, assets/images/hero-2400.webp 2400w" sizes="100vw" alt="">
+      <img class="loader__img loader__img--hero" src="assets/images/hero-1200.webp" srcset="assets/images/hero-1200.webp 1200w, assets/images/hero-1800.webp 1800w, assets/images/hero-2400.webp 2400w" sizes="100vw" alt="">
     </div>
     <p class="loader__brand"><span>N</span><span>O</span><span>V</span><span>A</span><span>R</span><span>A</span></p>
     <p class="loader__tag">Ambitions <span class="loader__star">✦</span> Réalisations</p>
@@ -131,7 +133,7 @@
          ============================================================ -->
     <section class="hero" id="accueil" data-theme="dark" data-chapter="00" data-chapter-name="Accueil" aria-labelledby="hero-title">
       <div class="hero__media" data-hero-media>
-        <img class="hero__img" src="assets/images/hero-2400.webp" srcset="assets/images/hero-1200.webp 1200w, assets/images/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1600" fetchpriority="high" decoding="async" alt="Tours de verre et d'acier vues en contre-plongée vers le ciel, au cœur d'un quartier d'affaires">
+        <img class="hero__img" src="assets/images/hero-2400.webp" srcset="assets/images/hero-1200.webp 1200w, assets/images/hero-1800.webp 1800w, assets/images/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1600" fetchpriority="high" decoding="async" alt="Tours de verre et d'acier vues en contre-plongée vers le ciel, au cœur d'un quartier d'affaires">
       </div>
       <div class="hero__veil" aria-hidden="true"></div>
 
@@ -181,21 +183,22 @@
           <h2 class="section-title visually-hidden" id="about-title">Une maison de conseil qui va jusqu'à la réalisation</h2>
         </header>
 
-        <p class="about__statement" data-reveal="fill">
-          Depuis 2009, NOVARA accompagne dirigeants et institutions dans les décisions qui façonnent leur avenir. Nous croyons qu'une ambition ne vaut que par la <em>qualité de son exécution</em>.
+        <p class="about__statement">
+          <span class="visually-hidden">Depuis 2009, NOVARA accompagne dirigeants et institutions dans les décisions qui façonnent leur avenir. Nous croyons qu'une ambition ne vaut que par la qualité de son exécution.</span>
+          <span data-reveal="fill" aria-hidden="true">Depuis 2009, NOVARA accompagne dirigeants et institutions dans les décisions qui façonnent leur avenir. Nous croyons qu'une ambition ne vaut que par la <em>qualité de son exécution</em>.</span>
         </p>
 
         <div class="about__grid">
           <figure class="about__figure about__figure--main" data-reveal="mask">
             <div class="media" data-parallax="-8">
-              <img src="assets/images/about-1600.webp" srcset="assets/images/about-800.webp 800w, assets/images/about-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Grande salle de réunion baignée de lumière naturelle, avec une longue table et des baies vitrées">
+              <img src="assets/images/about-1600.webp" srcset="assets/images/about-800.webp 800w, assets/images/about-1200.webp 1200w, assets/images/about-1600.webp 1600w" sizes="(min-width: 1024px) 58vw, 100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Grande salle de réunion baignée de lumière naturelle, avec une longue table et des baies vitrées">
             </div>
             <figcaption class="caption">Siège parisien — salle du conseil</figcaption>
           </figure>
 
           <figure class="about__figure about__figure--small" data-reveal="mask" data-depth="-60">
             <div class="media">
-              <img src="assets/images/city-800.webp" width="800" height="532" loading="lazy" decoding="async" alt="Gratte-ciel lumineux se détachant sur un ciel clair">
+              <img src="assets/images/city-800.webp" srcset="assets/images/city-600.webp 600w, assets/images/city-800.webp 800w, assets/images/city-1600.webp 1600w" sizes="(min-width: 1024px) 36vw, 70vw" width="800" height="532" loading="lazy" decoding="async" alt="Gratte-ciel lumineux se détachant sur un ciel clair">
             </div>
           </figure>
 

@@ -644,7 +644,8 @@ em { font-style: italic; }
   margin-bottom: clamp(4rem, 3rem + 6vw, 10rem);
 }
 /* Les mots découpés sont des inline-block : ils ne doivent pas hériter du retrait */
-.about__statement .word { color: rgba(17, 17, 17, 0.16); text-indent: 0; }
+.about__statement .word { color: rgba(17, 17, 17, 0.5); text-indent: 0; } /* contraste ≥ 3:1 dès le départ */
+.about__statement [data-reveal="fill"] { display: block; }
 .about__grid {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
